@@ -34,4 +34,3 @@ Technical Adherence Report
 
 Cloud Infrastructure Design 
 
-Wiki Site Setup 
